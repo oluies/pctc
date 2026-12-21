@@ -1,7 +1,7 @@
 val scala3Version = "3.9.0" // LTS
 val scottyVersion = "0.7.1"
 val duckdbVersion = "2.0.1.0"
-val munitVersion = "1.3.6"
+val munitVersion = "1.3.7"
 
 ThisBuild / organization := "io.github.oluies"
 ThisBuild / version := "0.1.0-SNAPSHOT"
