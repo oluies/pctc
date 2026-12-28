@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.12"
-# dependencies = ["numpy>=2.5.5", "cvxpy>=1.9.4"]
+# dependencies = ["numpy>=2.5.5", "cvxpy>=1.10.0"]
 # ///
 """Independent reference values for the max- and Doeblin informations.
 
